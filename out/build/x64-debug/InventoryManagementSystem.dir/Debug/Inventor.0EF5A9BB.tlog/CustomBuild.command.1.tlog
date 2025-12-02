@@ -1,0 +1,10 @@
+^C:\USERS\ALEXV\SOURCE\REPOS\INVENTORYMANAGEMENTSYSTEM\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/AlexV/source/repos/InventoryManagementSystem -BC:/Users/AlexV/source/repos/InventoryManagementSystem/out/build/x64-debug --check-stamp-file C:/Users/AlexV/source/repos/InventoryManagementSystem/out/build/x64-debug/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

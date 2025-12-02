@@ -1,0 +1,3 @@
+C:/Users/AlexV/source/repos/InventoryManagementSystem/out/build/x64-debug/CMakeFiles/InventoryManagementSystem.dir
+C:/Users/AlexV/source/repos/InventoryManagementSystem/out/build/x64-debug/CMakeFiles/ALL_BUILD.dir
+C:/Users/AlexV/source/repos/InventoryManagementSystem/out/build/x64-debug/CMakeFiles/ZERO_CHECK.dir
